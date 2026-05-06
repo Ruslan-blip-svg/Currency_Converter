@@ -1,0 +1,34 @@
+[
+  {
+    "timestamp": "2024-01-15 14:30:25",
+    "amount": 100,
+    "from_currency": "USD",
+    "to_currency": "EUR",
+    "result": 91.85,
+    "rate": 0.9185
+  },
+  {
+    "timestamp": "2024-01-15 14:35:12",
+    "amount": 50,
+    "from_currency": "EUR",
+    "to_currency": "GBP",
+    "result": 42.75,
+    "rate": 0.855
+  },
+  {
+    "timestamp": "2024-01-15 14:40:33",
+    "amount": 1000,
+    "from_currency": "RUB",
+    "to_currency": "USD",
+    "result": 11.05,
+    "rate": 0.01105
+  },
+  {
+    "timestamp": "2024-01-15 14:45:18",
+    "amount": 75.5,
+    "from_currency": "USD",
+    "to_currency": "JPY",
+    "result": 11247.45,
+    "rate": 148.97
+  }
+]
